@@ -1,0 +1,317 @@
+Internal Error ()
+citeturn37view0 [wordlim: 200] Source: open({"ref_id":"https://akoni.com/products/akoni-andra-black-akx-549b-47.js","lineno":null}); 
+URL https://akoni.com/products/akoni-andra-black-akx-549b-47.js is not accessible via this tool.--------------------------------------------------------------------------------
+Akoni® Astrolis - Designer Sunglasses for Men and Women (https://akoni.com/products/akoni-astrolis-black-iron-aks-546a-55)
+citeturn37view1 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/akoni-astrolis-black-iron-aks-546a-55","lineno":null}); Total lines: 177
+L98: Inspired by the Inspired by stellar navigation and celestial guidance, Astrolis explores the balance between technical mastery and refined aesthetics. This aviation-inspired titanium frame introduces a new expression of lightness and precision through a sophisticated round pilot silhouette. A flat temple with acetate tips enhances comfort, while the titanium top bar, crystal acetate bridge insert, and intricate knurling details create a refined dialogue between engineering and elegance.
+L104: SKU: AKS-546A-55
+L106: Size (mm): 55/19-145
+L110: Frame: Japanese titanium with acetate detail
+L112: Temples: Japanese titanium with threaded tube screw system
+L114: Nose Pads: Ceramic with beta-titanium arms
+L116: Lenses: G15 Polarized Lenses, CR-39 with anti-reflective coating, 4-base curvature, Category 3P tint
+L118: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Atlas - Designer Optical Glasses for Men and Women (https://akoni.com/products/akoni-atlas-12k-gold-akx-545c-55)
+citeturn37view2 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/akoni-atlas-12k-gold-akx-545c-55","lineno":null}); Total lines: 149
+L102: SKU: AKX-545C-55
+L104: Size (mm): 55/19-150
+L108: Frame: Japanese titanium
+L110: Temples: Japanese titanium with threaded tube screw system
+L112: Nose Pads: Ceramic with beta-titanium arms
+L114: Lenses: Clear demo lenses
+L116: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Compton - Designer Optical Glasses for Men (https://akoni.com/products/akoni-compton-black-akx-542a-51)
+citeturn37view3 [wordlim: 200] Crawled: 2 days ago; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/akoni-compton-black-akx-542a-51","lineno":null}); Total lines: 149
+L96: Inspired by the NASA gamma-ray observatory, Compton evokes clarity of vision, refined observation, and technical precision. This everyday optical frame reinterprets timeless design through a masculine lens, combining a classic rectangular silhouette with engineered details. The acetate rim and metal nose bridge create a sophisticated contrast between depth and luminosity, while the aerodynamic winglet detail and signature knurling temples express a refined technical identity.
+L102: SKU: AKX-542A-51
+L104: Size (mm): 51/19-142
+L108: Frame: Japanese acetate with titanium details
+L110: Temples: Japanese titanium with threaded tube screw system
+L112: Nose Pads: Ceramic with beta-titanium arms
+L114: Lenses: Clear demo lenses
+L116: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Giano-Two - Designer Sunglasses for Men and Women (https://akoni.com/products/akoni-giano-two-brushed-12k-gold-aks-548a-50)
+citeturn37view4 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/akoni-giano-two-brushed-12k-gold-aks-548a-50","lineno":null}); Total lines: 177
+L98: Inspired by Earth observation satellites, Giano-Two embodies precision, clarity, and sophisticated technical refinement. The soft square silhouette is elevated through a layered titanium double rim, creating a lightweight yet distinctive expression of engineered elegance. Subtle pressed-line details, knurled temples, and a sculpted rim inspired by side-shield aesthetics reveal a meticulous approach to construction.
+L99: The flat temple with acetate tips enhances comfort, completing a design where advanced technology meets refined wearability.
+L104: SKU: AKS-548A-50
+L106: Size (mm): 50/20-145
+L110: Frame: Japanese titanium
+L112: Temples: Japanese titanium with threaded tube screw system
+L114: Nose Pads: Ceramic with beta-titanium arms
+L116: Lenses: Moonlight Lenses, CR-39 with anti-reflective coating, 4-base curvature, Category 2 tint
+L118: Country of Origin: Made in Japan
+
+Akoni® Andra - Designer Sunglasses for Men and Women (https://akoni.com/products/akoni-andra-crystal-black-aks-549a-47)
+citeturn39view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn38view0","lineno":98}); Total lines: 179
+L98: This style embodies a universal expression where classic elegance meets contemporary sophistication. This unisex acetate pantos reinterprets timeless eyewear codes through refined proportions and sculptural detailing. The soft curves, keyhole bridge, and bezel-milled upper rim create a balance of lightness and precision, while the signature laminated temples introduce layered depth and exceptional craftsmanship.
+L104: SKU: AKS-549A-47
+L106: Size (mm): 47/21-145
+L110: Frame: Japanese acetate
+L112: Temples: Japanese acetate
+L118: Lenses: Light Deep Emerald Gradient Lenses, Acrylic with anti-reflective coating, 4-base curvature, Category 1 tint
+L120: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Atlas - Designer Sunglasses for Men and Women (https://akoni.com/products/akoni-atlas-brushed-12k-gold-aks-545a-55)
+citeturn39view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn38view1","lineno":98}); Total lines: 177
+L104: SKU: AKS-545A-55
+L106: Size (mm): 55/19-150
+L110: Frame: Japanese titanium
+L112: Temples: Japanese titanium with threaded tube screw system
+L114: Nose Pads: Ceramic with beta-titanium arms
+L116: Lenses: Deep Emerald Green Lenses, CR-39 with anti-reflective coating, 4-base curvature, Category 3 tint
+L118: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Starliner - Designer Sunglasses for Men (https://akoni.com/products/akoni-starliner-black-iron-aks-544a-57)
+citeturn39view2 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn38view3","lineno":98}); Total lines: 177
+L98: Inspired by next-generation spacecraft, Starliner embodies precision engineering, controlled power, and forward-driven innovation. The navigator silhouette balances a lightweight half-rim construction with enhanced adjustable temples, creating a refined expression of technical performance and dynamic masculinity. Mechanical junctions, layered acetate accents, and engineered detailing transform function into a sophisticated design language.
+L104: SKU: AKS-544A-57
+L106: Size (mm): 57/16-149
+L110: Frame: Japanese titanium with acetate detail
+L112: Temples: Japanese titanium with threaded tube screw system
+L114: Nose Pads: Ceramic with beta-titanium arms
+L116: Lenses: Deep Emerald Green Lenses, CR-39 with anti-reflective coating, 4-base curvature, Category 3 tint
+L118: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Stellaris - Designer Sunglasses for Men (https://akoni.com/products/akoni-stellaris-crystal-black-aks-541a-54)
+citeturn39view3 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn38view4","lineno":98}); Total lines: 177
+L104: SKU: AKS-541A-54
+L106: Size (mm): 54/19-149
+L110: Frame: Japanese titanium with japanese acetate rims
+L112: Temples: Japanese titanium with threaded tube screw system
+L114: Nose Pads: Ceramic with beta-titanium arms
+L116: Lenses: G15 Polarized Lenses, CR-39 with anti-reflective coating, 4-base curvature, Category 3P tint
+L118: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Vera - Designer Optical Glasses for Men and Women (https://akoni.com/products/akoni-vera-black-akx-543a-54)
+citeturn39view4 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn38view5","lineno":98}); Total lines: 148
+L96: Inspired by the telescope named after Vera Rubin, Vera embodies sharpness, precision, and controlled intensity. The oversized squared silhouette is defined by sculpted lines, stepped acetate detailing, and aerodynamic temples that create a dynamic racing-inspired expression. A design where graphic performance meets refined structure, balancing masculine attitude with a contemporary unisex appeal.
+L102: SKU: AKX-543A-54
+L104: Size (mm): 54/19-147
+L107: Frame: Japanese acetate with custom titanium end-piece
+L109: Temples: Custom sculpted titanium temple with threaded tube screw system
+L113: Lenses: Clear demo lenses
+L115: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Argo - Designer Optical Glasses for Men and Women (https://akoni.com/products/akoni-argo-black-akx-538a-55)
+citeturn39view5 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn38view6","lineno":98}); Total lines: 161
+L117: SKU: AKX-538A-55
+L119: Size (mm): 55/17-145
+L123: Frame: Japanese acetate
+L125: Temples: Japanese titanium
+L127: Lenses: Clear Lenses
+L128: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Astria - Designer Sunglasses for Men and Women (https://akoni.com/products/akoni-astria-matte-black-aks-532a-48)
+citeturn39view6 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn38view7","lineno":98}); Total lines: 173
+L95: Signature double rims, integrated side shields, and knurled faceting celebrate technical precision, while acetate temple tips ensure comfort—eyewear where heritage, engineering, and luminous sophistication converge.
+L100: SKU: AKS-532A-48
+L102: Size (mm): 48/22-142
+L106: Frame: Japanese titanium with plastic sideshield
+L108: Temples: Custom sculpted titanium temple with threaded tube screw system
+L110: Nose pads: Ceramic with beta-titanium nose pad arms
+L112: Sun Lenses: Dark Grey Lenses, CR-39 lenses with anti-reflective coating, 0-base curvature, Category 3 tint
+L114: Country of Origin: Made in Japan
+
+Akoni® Atlantis - Designer Sunglasses for Men and Women (https://akoni.com/products/akoni-atlantis-brushed-12k-gold-aks-534a-55)
+citeturn40view0 [wordlim: 200] Crawled: last month; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/akoni-atlantis-brushed-12k-gold-aks-534a-55","lineno":98}); Total lines: 178
+L102: SKU: AKS-534A-55
+L104: Size (mm): 55/18-147
+L108: Frame: Japanese titanium with titanium interlocking side shields
+L110: Temples: Custom titanium end-piece, Japanese titanium with threaded tube screw system
+L112: Nose pads: Ceramic with beta-titanium nose pad arms
+L114: Sun Lenses: Bright Emerald Green Lenses, CR-39 lenses with anti-reflective coating, 2-base curvature, Category 2 tint
+--------------------------------------------------------------------------------
+Akoni® Calisto Photochromic - Designer Sunglasses for Men and Women (https://akoni.com/products/calisto-photochromic)
+citeturn40view1 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/calisto-photochromic","lineno":98}); Total lines: 162
+L85: Updating the classic aviator style with a fresh 21st-century spin, Calisto's unique double-rim design is crafted from hand-finished brushed titanium. The frame’s brow bar is inlaid with enamel in complementary accent colors for a sophisticated, timeless look.
+L90: SKU: AKS-303D-51
+L92: Size (mm): 51/23-142
+L96: Hinges: Custom titanium threaded tube screw system
+L98: Temples: Custom titanium with fluted round component
+L100: Nose Pads: Ceramic w/beta-titanium arms
+L102: Lenses: Photochromic Green lenses, 4-base CR-39
+L104: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Cassini Photochromic - Designer Sunglasses for Men and Women (https://akoni.com/products/cassini-photochromic)
+citeturn40view2 [wordlim: 200] Crawled: 4 weeks ago; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/cassini-photochromic","lineno":98}); Total lines: 165
+L88: Cassini’s double-rimmed titanium design is one of Akoni’s most architectural, making very clear the confident, artistic and cultured positioning that sets the brand apart. Relying on a distinctive retro-futuristic vibe, the frame plays with powerful tonal pairings and two Akoni signatures: tactile knurlings placed at custom titanium temples and a sleekly positioned titanium browbar.
+L94: SKU: AKS-304D-48
+L95: Size (mm): 48/23-140
+L99: Hinges: Custom titanium threaded tube screw system
+L101: Temples: Custom titanium with fluted round component
+L103: Nose Pads: Ceramic w/beta-titanium arms
+L105: Lenses: Photochromic green, 4-base CR-39
+L107: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Eris Gold - Designer Sunglasses for Men and Women (https://akoni.com/products/eris-gold)
+citeturn40view3 [wordlim: 200] Crawled: 3 weeks ago; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/eris-gold","lineno":98}); Total lines: 176
+L92: SKU: AKS-505F-46
+L94: Size (mm): 46/22-140
+L98: Hinges: Custom titanium threaded tube screw system
+L100: Temples: Custom titanium end-piece, Japanese titanium with threaded tube screw system
+L102: Nose Pads: Ceramic w/beta-titanium arms
+L104: Sun Lenses: Deep Emerald Green lenses - CR-39 lenses with anti-reflective coating, 0-base curvature, Category 3
+L106: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Europa - Designer Sunglasses for Men and Women (https://akoni.com/products/akoni-europa-photochromic-lenses-aks-200d-50)
+citeturn40view4 [wordlim: 200] Crawled: 4 days ago; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/akoni-europa-photochromic-lenses-aks-200d-50","lineno":98}); Total lines: 178
+L94: SKU: AKS-200D-50
+L95: Size (mm): 50/21-142
+L99: Hinges: Custom titanium threaded tube screw system
+L101: Temples: custom titanium temple with knurled round component
+L103: Nose Pads: Ceramic w/beta-titanium arms
+L105: Sun Lenses: Photo Light Green lenses; 4-base high contrast polarized PU with front and back layer anti-reflective coating
+L107: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Internal Error ()
+citeturn40view5 [wordlim: 200] Source: open({"ref_id":"https://akoni.com/products/explorer","lineno":98}); 
+URL https://akoni.com/products/explorer is not accessible via this tool.--------------------------------------------------------------------------------
+Akoni® Juno-Three - Designer Sunglasses for Men and Women (https://akoni.com/products/akoni-juno-three-brushed-12k-gold-aks-536a-53)
+citeturn40view6 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/akoni-juno-three-brushed-12k-gold-aks-536a-53","lineno":98}); Total lines: 172
+L100: SKU: AKS-536A-53
+L102: Size (mm): 53/18-145
+L105: Frame: Rimless with Japanese titanium structure
+L107: Temples: Japanese titanium with threaded tube screw system
+L109: Nose Pads: Ceramic with beta-titanium nose pad arms
+L111: Sun Lenses: Dark Grey to Olive Lenses, nylon based with anti-reflective coating, 4-base curvature, Category 2 tint
+L113: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Juno - Four - Designer Optical Glasses for Men and Women (https://akoni.com/products/juno-four)
+citeturn40view7 [wordlim: 200] Crawled: last month; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/juno-four","lineno":98}); Total lines: 157
+L111: SKU: AKX-540A-55
+L113: Size (mm): 55/18-145
+L117: Frame: Rimless frame with japanese titanium nose bridge and temples
+L118: Temples: Custom titanium temple
+L120: Nose Pads: Ceramic with beta-titanium nose pad arms
+L122: Lenses: Clear, 4-base nylon lenses
+L124: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Jura - Designer Sunglasses for Men and Women (https://akoni.com/products/akoni-jura-crystal-black-aks-537a-49)
+citeturn40view8 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/akoni-jura-crystal-black-aks-537a-49","lineno":98}); Total lines: 172
+L99: SKU: AKS-537A-49
+L101: Size (mm): 49/25-145
+L105: Frame: Rimless with Japanese titanium structure and acetate rims
+L107: Temples: Japanese titanium with threaded tube screw system
+L109: Nose Pads: Ceramic with beta-titanium nose pad arms
+L111: Sun Lenses: Dark Grey Lenses, nylon based with anti-reflective coating, 2-base curvature, Category 2 tint
+L113: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Pegasus-Two - Designer Sunglasses for Men and Women (https://akoni.com/products/akoni-pegasus-two-black-aks-535a-54)
+citeturn40view9 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/akoni-pegasus-two-black-aks-535a-54","lineno":98}); Total lines: 171
+L93: The design evokes the elegance and precision of an aerodynamic wing, with titanium interlocks ensuring structural integrity and the sharp lines, pronounced facets, and refined contours create a streamlined, sculptural silhouette.
+L98: SKU: AKS-535A-54
+L100: Size (mm): 54/20-150
+L104: Frame: Japanese acetate with titanium side shields
+L106: Temples: Japanese Acetate
+L110: Sun Lenses: Dark Grey Lenses, CR-39 lenses with anti-reflective coating, 4-base curvature, Category 3 tint
+L112: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Pegasus - Designer Sunglasses for Men (https://akoni.com/products/akoni-pegasus-matte-crystal-black-aks-528d-54)
+citeturn40view10 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/akoni-pegasus-matte-crystal-black-aks-528d-54","lineno":98}); Total lines: 181
+--------------------------------------------------------------------------------
+Akoni® Proteus Rx - Designer Optical Glasses for Men and Women (https://akoni.com/products/proteus-1 ; rewritten summary of https://akoni.com/products/akoni-proteus-rx-brushed-12k-gold-akx-539b-52)
+citeturn40view11 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/proteus-1","lineno":98}); Redirected to URL: https://akoni.com/products/akoni-proteus-rx-brushed-12k-gold-akx-539b-52; Total lines: 144
+L97: SKU: AKX-539B-52
+L99: Size (mm): 52/19-145
+L103: Frame: Japanese titanium with enamel details
+L105: Temples: Japanese titanium with threaded tube screw system
+L107: Nose Pads: Ceramic with beta-titanium arms
+L109: Lenses: Clear lenses
+L111: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Proteus - Designer Sunglasses for Men and Women (https://akoni.com/products/proteus)
+citeturn40view12 [wordlim: 200] Crawled: 2 days ago; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/proteus","lineno":98}); Total lines: 170
+L97: SKU: AKS-539A-52
+L99: Size (mm): 52/19-145
+L103: Frame: Japanese titanium with enamel details
+L105: Temples: Japanese titanium with threaded tube screw system
+L107: Nose Pads: Ceramic with beta-titanium arms
+L109: Sun Lenses: Light Deep Emerald Gradient Lenses, CR-39 lenses with anti-reflective coating, 4-base curvature, Category 1 tint
+L111: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Ursa - Designer Optical Glasses for Men (https://akoni.com/products/ursa)
+citeturn40view13 [wordlim: 200] Crawled: 2 months ago; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/ursa","lineno":98}); Total lines: 253
+
+Akoni® Calisto Photochromic - Designer Sunglasses for Men and Women (https://akoni.com/products/calisto-photochromic)
+citeturn41view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn40view1","lineno":80}); Total lines: 168
+L90: Updating the classic aviator style with a fresh 21st-century spin, Calisto's unique double-rim design is crafted from hand-finished brushed titanium. The frame’s brow bar is inlaid with enamel in complementary accent colors for a sophisticated, timeless look.
+L96: SKU: AKS-303D-51
+L98: Size (mm): 51/23-142
+L102: Hinges: Custom titanium threaded tube screw system
+L103: Temples: Custom titanium with fluted round component
+L105: Nose Pads: Ceramic w/beta-titanium arms
+L107: Lenses: Photochromic Green lenses, 4-base CR-39
+L109: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Cassini Photochromic - Designer Sunglasses for Men and Women (https://akoni.com/products/cassini-photochromic)
+citeturn41view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn40view2","lineno":85}); Total lines: 168
+L90: Cassini’s double-rimmed titanium design is one of Akoni’s most architectural, making very clear the confident, artistic and cultured positioning that sets the brand apart. Relying on a distinctive retro-futuristic vibe, the frame plays with powerful tonal pairings and two Akoni signatures: tactile knurlings placed at custom titanium temples and a sleekly positioned titanium browbar.
+L96: SKU: AKS-304D-48
+L97: Size (mm): 48/23-140
+L101: Hinges: Custom titanium threaded tube screw system
+L103: Temples: Custom titanium with fluted round component
+L105: Nose Pads: Ceramic w/beta-titanium arms
+L107: Lenses: Photochromic green, 4-base CR-39
+L109: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Eris Gold - Designer Sunglasses for Men and Women (https://akoni.com/products/eris-gold)
+citeturn41view2 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn40view3","lineno":80}); Total lines: 178
+L86: Eris Gold is a Limited Edition creation that celebrates the poetic power of repetition. Its co-centered titanium frames are extremely lightweight yet exceptionally strong, while the side shield’s circular pattern echoes both the Akoni logo and the lyrical potential of multiples. Drawing from Akoni’s Gold Series, 2 Micron 18k Gold and antiqued silver details add radiant elegance, complemented by deep emerald green lenses.
+L94: SKU: AKS-505F-46
+L96: Size (mm): 46/22-140
+L100: Hinges: Custom titanium threaded tube screw system
+L102: Temples: Custom titanium end-piece, Japanese titanium with threaded tube screw system
+L104: Nose Pads: Ceramic w/beta-titanium arms
+L106: Sun Lenses: Deep Emerald Green lenses - CR-39 lenses with anti-reflective coating, 0-base curvature, Category 3
+L108: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Europa - Designer Sunglasses for Men and Women (https://akoni.com/products/akoni-europa-photochromic-lenses-aks-200d-50)
+citeturn41view3 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn40view4","lineno":84}); Total lines: 180
+L96: SKU: AKS-200D-50
+L97: Size (mm): 50/21-142
+L101: Hinges: Custom titanium threaded tube screw system
+L103: Temples: custom titanium temple with knurled round component
+L105: Nose Pads: Ceramic w/beta-titanium arms
+L107: Sun Lenses: Photo Light Green lenses; 4-base high contrast polarized PU with front and back layer anti-reflective coating
+L109: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Pegasus - Designer Sunglasses for Men (https://akoni.com/products/akoni-pegasus-matte-crystal-black-aks-528d-54)
+citeturn41view4 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn40view10","lineno":110}); Total lines: 181
+L106: SKU: AKS-528D-54
+L108: Size (mm): 54/20-150
+L112: Frame: Japanese acetate
+L114: Temples: Japanese acetate
+L120: Lenses: Light Deep Emerald Green gradient Lenses, CR-39 lenses with anti-reflective coating, 4-base curvature, Category 1 tint
+L122: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Akoni® Ursa - Designer Optical Glasses for Men (https://akoni.com/products/ursa ; rewritten summary of https://akoni.com/products/akoni-ursa-black-akx-533a-49)
+citeturn41view5 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({"ref_id":"turn40view13","lineno":170}); Redirected to URL: https://akoni.com/products/akoni-ursa-black-akx-533a-49; Total lines: 165
+L111: Named for the Latin word for “bear” and the constellation Ursa Major, Ursa draws on mythology and celestial symbolism, evoking strength, protection, and enduring presence. Its refined pantos silhouette reinterprets a timeless everyday style, amplified with substantial lines and sculptural presence to create a contemporary, confident aesthetic. Crafted from thick, high-quality acetate, Ursa features finely etched millings and textured surfaces that enhance luminosity and emphasize clean, defined lines
+L116: SKU: AKX-533A-49
+L118: Size (mm): 49/22-148
+L122: Frame: Japanese acetate
+L124: Temples: Japanese acetate
+L130: Lenses: Clear, 4-base CR-39
+L132: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Internal Error ()
+citeturn41view6 [wordlim: 200] Source: open({"ref_id":"https://akoni.com/products/akoni-luna-two-crystal-black-akx-547a-49","lineno":95}); 
+URL https://akoni.com/products/akoni-luna-two-crystal-black-akx-547a-49 is not accessible via this tool.
+Empty search results
+No results were found for the provided queries--------------------------------------------------------------------------------
+Akoni® Pegasus - Designer Sunglasses for Men (https://akoni.com/products/akoni-pegasus-matte-crystal-grey-aks-528e-54)
+citeturn42view0 [wordlim: 200] Crawled: 3 weeks ago; Content type: text/html; Source: open({"ref_id":"https://akoni.com/products/akoni-pegasus-matte-crystal-grey-aks-528e-54","lineno":105}); Total lines: 182
+L106: SKU: AKS-528E-54
+L108: Size (mm): 54/20-150
+L112: Frame: Japanese acetate
+L114: Lenses: Japanese acetate
+L120: Lenses: Light Deep Emerald Green gradient Lenses, CR-39 lenses with anti-reflective coating, 4-base curvature, Category 1 tint
+L122: Country of Origin: Made in Japan
+--------------------------------------------------------------------------------
+Internal Error ()
+citeturn42view1 [wordlim: 200] Source: open({"ref_id":"https://akoni.com/products/explorer","lineno":90}); 
+URL https://akoni.com/products/explorer is not accessible via this tool.

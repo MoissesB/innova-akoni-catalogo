@@ -1,0 +1,177 @@
+{
+  "reviewDate": "2026-11-21",
+  "models": 120,
+  "variants": 565,
+  "missingMaterials": [],
+  "corrections": [
+    {
+      "model": "andra-optica",
+      "frontMaterial": "Japanese acetate",
+      "templeMaterial": "Japanese acetate",
+      "source": "https://akoni.com/products/akoni-andra-black-akx-549b-47; https://akoni.com/products/akoni-andra-crystal-black-aks-549a-47"
+    },
+    {
+      "model": "andra-sol",
+      "frontMaterial": "Japanese acetate",
+      "templeMaterial": "Japanese acetate",
+      "source": "https://akoni.com/products/akoni-andra-crystal-black-aks-549a-47"
+    },
+    {
+      "model": "astrolis-sol",
+      "frontMaterial": "Japanese titanium with acetate detail",
+      "templeMaterial": "Japanese titanium with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-astrolis-black-iron-aks-546a-55"
+    },
+    {
+      "model": "atlas-optica",
+      "frontMaterial": "Japanese titanium",
+      "templeMaterial": "Japanese titanium with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-atlas-12k-gold-akx-545c-55"
+    },
+    {
+      "model": "atlas-sol",
+      "frontMaterial": "Japanese titanium",
+      "templeMaterial": "Japanese titanium with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-atlas-brushed-12k-gold-aks-545a-55"
+    },
+    {
+      "model": "compton-optica",
+      "frontMaterial": "Japanese acetate with titanium details",
+      "templeMaterial": "Japanese titanium with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-compton-black-akx-542a-51"
+    },
+    {
+      "model": "giano-two-sol",
+      "frontMaterial": "Japanese titanium",
+      "templeMaterial": "Japanese titanium with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-giano-two-brushed-12k-gold-aks-548a-50"
+    },
+    {
+      "model": "luna-two-optica",
+      "frontMaterial": "Japanese acetate",
+      "templeMaterial": "Japanese acetate",
+      "source": "https://akoni.com/products/akoni-luna-two-nova-pink-akx-547c-49"
+    },
+    {
+      "model": "starliner-sol",
+      "frontMaterial": "Japanese titanium with acetate detail",
+      "templeMaterial": "Japanese titanium with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-starliner-black-iron-aks-544a-57"
+    },
+    {
+      "model": "stellaris-sol",
+      "frontMaterial": "Japanese titanium with Japanese acetate rims",
+      "templeMaterial": "Japanese titanium with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-stellaris-crystal-black-aks-541a-54"
+    },
+    {
+      "model": "vera-optica",
+      "frontMaterial": "Japanese acetate with custom titanium end-piece",
+      "templeMaterial": "Custom sculpted titanium temple with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-vera-black-akx-543a-54"
+    },
+    {
+      "model": "argo-optica",
+      "frontMaterial": "Japanese acetate",
+      "templeMaterial": "Japanese titanium",
+      "source": "https://akoni.com/products/akoni-argo-black-akx-538a-55"
+    },
+    {
+      "model": "astria-sol",
+      "frontMaterial": "Japanese titanium with plastic side shields",
+      "templeMaterial": "Custom sculpted titanium temple with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-astria-matte-black-aks-532a-48"
+    },
+    {
+      "model": "atlantis-sol",
+      "frontMaterial": "Japanese titanium with titanium interlocking side shields",
+      "templeMaterial": "Japanese titanium with custom end-piece and threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-atlantis-brushed-12k-gold-aks-534a-55"
+    },
+    {
+      "model": "calisto-photochromic-sol",
+      "frontMaterial": "Titanium with enamel details",
+      "templeMaterial": "Titanium with fluted round component",
+      "source": "https://akoni.com/products/calisto-photochromic"
+    },
+    {
+      "model": "cassini-photochromic-sol",
+      "frontMaterial": "Titanium",
+      "templeMaterial": "Titanium with fluted round component",
+      "source": "https://akoni.com/products/cassini-photochromic"
+    },
+    {
+      "model": "eris-gold-sol",
+      "frontMaterial": "Titanium",
+      "templeMaterial": "Japanese titanium with custom end-piece and threaded tube screw system",
+      "source": "https://akoni.com/products/eris-gold"
+    },
+    {
+      "model": "europa-photochromic-lenses-sol",
+      "frontMaterial": "Japanese titanium",
+      "templeMaterial": "Titanium with knurled round component",
+      "source": "https://akoni.com/products/akoni-europa-photochromic-lenses-aks-200d-50; supplied Akoni workbook, Europa construction"
+    },
+    {
+      "model": "explorer-sol",
+      "frontMaterial": "Ski mask with aluminium details",
+      "templeMaterial": "Not applicable — strap fastening",
+      "madeIn": "Italy",
+      "source": "https://akoni.com/products/explorer"
+    },
+    {
+      "model": "juno-three-sol",
+      "frontMaterial": "Rimless with Japanese titanium structure",
+      "templeMaterial": "Japanese titanium with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-juno-three-brushed-12k-gold-aks-536a-53"
+    },
+    {
+      "model": "juno-four-optica",
+      "frontMaterial": "Rimless with Japanese titanium bridge",
+      "templeMaterial": "Custom titanium temple",
+      "source": "https://akoni.com/products/juno-four"
+    },
+    {
+      "model": "jura-sol",
+      "frontMaterial": "Japanese titanium structure with acetate rims",
+      "templeMaterial": "Japanese titanium with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-jura-crystal-black-aks-537a-49"
+    },
+    {
+      "model": "pegasus-two-sol",
+      "frontMaterial": "Japanese acetate with titanium side shields",
+      "templeMaterial": "Japanese acetate",
+      "source": "https://akoni.com/products/akoni-pegasus-two-black-aks-535a-54"
+    },
+    {
+      "model": "pegasus-matte-crystal-black-sol",
+      "frontMaterial": "Japanese acetate",
+      "templeMaterial": "Japanese acetate",
+      "source": "https://akoni.com/products/akoni-pegasus-matte-crystal-black-aks-528d-54"
+    },
+    {
+      "model": "pegasus-matte-crystal-grey-sol",
+      "frontMaterial": "Japanese acetate",
+      "templeMaterial": "Japanese acetate",
+      "source": "https://akoni.com/products/akoni-pegasus-matte-crystal-grey-aks-528e-54; https://akoni.com/products/akoni-pegasus-matte-crystal-black-aks-528d-54"
+    },
+    {
+      "model": "proteus-optica",
+      "frontMaterial": "Japanese titanium with enamel details",
+      "templeMaterial": "Japanese titanium with threaded tube screw system",
+      "source": "https://akoni.com/products/akoni-proteus-rx-brushed-12k-gold-akx-539b-52"
+    },
+    {
+      "model": "proteus-sol",
+      "frontMaterial": "Japanese titanium with enamel details",
+      "templeMaterial": "Japanese titanium with threaded tube screw system",
+      "source": "https://akoni.com/products/proteus"
+    },
+    {
+      "model": "ursa-optica",
+      "frontMaterial": "Japanese acetate",
+      "templeMaterial": "Japanese acetate",
+      "source": "https://akoni.com/products/akoni-ursa-black-akx-533a-49"
+    }
+  ]
+}
