@@ -67,3 +67,6 @@
 @media(max-width:520px){.audience-control{min-width:0}.header-actions #modeButton{max-width:98px;padding:7px;font-size:.48rem;line-height:1.25;white-space:normal}.collection-line-grid{gap:7px}.collection-line{min-height:245px}.collection-line figcaption{left:12px;right:12px;bottom:14px}.collection-line strong{font-size:1.5rem}.campaign-tile{min-height:260px}.campaign-tile__copy{bottom:16px;left:16px;right:16px}.campaign-tile__copy strong{font-size:2rem}.catalog-grid .campaign-tile--wide{min-height:250px}}
 @media(prefers-reduced-motion:reduce){.campaign-tile img,.collection-line img{transition:none}}
 .header-actions #langButton{border:0;background:transparent;color:var(--ink);font-size:.66rem;font-weight:700;letter-spacing:.08em;padding:9px 3px;cursor:pointer;max-width:55px}.header-actions #langButton:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.specs--family{grid-template-columns:1fr;margin-top:-1px}.specs dd{line-height:1.5}.variant-chip small{line-height:1.45}
+
+/* A complete translated prompt must fit a narrow catalogue viewport. */
+.mode-prompt { max-width:100%; white-space:normal; text-align:left; overflow-wrap:break-word; }
